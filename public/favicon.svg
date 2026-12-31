@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#3b0824"/>
+      <stop offset="100%" stop-color="#11020b"/>
+    </radialGradient>
+    <linearGradient id="heart" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff99c2"/>
+      <stop offset="50%" stop-color="#ff2e6d"/>
+      <stop offset="100%" stop-color="#b80d48"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="64" height="64" rx="18" fill="url(#bg)"/>
+  <path
+    d="M32 50C32 50 12 37.2 12 23.4C12 16.5 17.4 11.5 23.6 11.5C27.5 11.5 30.6 13.7 32 16.8C33.4 13.7 36.5 11.5 40.4 11.5C46.6 11.5 52 16.5 52 23.4C52 37.2 32 50 32 50Z"
+    fill="url(#heart)"
+    filter="url(#glow)"
+  />
+  <path d="M22 21.5C22 18.8 24.1 17 26.5 17" stroke="#ffd8e8" stroke-width="2.4" stroke-linecap="round" fill="none" opacity="0.85"/>
+</svg>
